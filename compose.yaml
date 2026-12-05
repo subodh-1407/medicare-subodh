@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: medicare
+      POSTGRES_PASSWORD: medicare
+      POSTGRES_DB: medicare
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - medicare-db:/var/lib/postgresql/data
+      - ./database/medicare_dump.sql:/docker-entrypoint-initdb.d/01-medicare.sql:ro
+volumes:
+  medicare-db:
+
