@@ -20,6 +20,10 @@ export function createApp(db, secret) {
   app.use(express.json({ limit: '100kb' }));
   const api = express.Router();
   app.use('/api', api);
+  api.get('/health', async (_req, res) => {
+    await db.query('SELECT 1');
+    res.json({ status: 'ok' });
+  });
   const allow = (...roles) => (req, _res, next) => {
     if (!roles.includes(req.user.role)) fail(403, 'This action is unavailable for your role');
     next();

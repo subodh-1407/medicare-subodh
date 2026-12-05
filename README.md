@@ -16,6 +16,12 @@ Open **http://127.0.0.1:3000**. With no `DATABASE_URL`, the backend uses a persi
 
 For frontend development, run `npm run api` and `npm run dev` in separate terminals. Vite runs at **http://localhost:5173** and proxies API requests to port 3000.
 
+## Hosted demo
+
+[Deploy to Render](https://render.com/deploy?repo=https%3A%2F%2Fgithub.com%2Fsubodh-1407%2Fmedicare-subodh) provisions the web app and a PostgreSQL database from `render.yaml`. The first start initializes the empty database with synthetic demo records. The deployed service uses a generated JWT secret and connects to the database over Render's internal network.
+
+Use synthetic information in public demo deployments. The seeded accounts are shared.
+
 ## PostgreSQL server
 
 The project uses React 19, React Router 7, Vite 8, Node.js 22, Express 5 and PostgreSQL 16. The server database adapter uses `pg`, and login uses bcrypt and JWT.
