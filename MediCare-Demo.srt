@@ -1,0 +1,186 @@
+1
+00:00:00,301 --> 00:00:08,823
+Hi, I'm Subodh. This is MediCare, my
+Software Engineer Intern evaluation for
+
+2
+00:00:08,843 --> 00:00:15,875
+Cancard. The app uses React, Express, and
+PostgreSQL.
+
+3
+00:00:19,950 --> 00:00:25,715
+I'll start as a patient and take one visit
+through booking, prescription,
+
+4
+00:00:25,735 --> 00:00:31,431
+checkout, and pharmacy fulfilment. The
+walkthrough uses a fresh database
+
+5
+00:00:31,451 --> 00:00:33,374
+with sample records.
+
+6
+00:00:37,448 --> 00:00:43,844
+On Priya's dashboard I can see her next
+appointment, prescriptions, and lab
+
+7
+00:00:43,864 --> 00:00:49,252
+reports. I'll open Find a doctor and search
+for cardiology.
+
+8
+00:00:53,328 --> 00:00:59,387
+The directory shows Dr. Rao's specialty,
+consultation fee, and next
+
+9
+00:00:59,407 --> 00:01:04,628
+available time. I'll open his profile and
+start a booking.
+
+10
+00:01:08,700 --> 00:01:15,033
+The calendar disables past dates and the
+doctor's weekly day off. Available
+
+11
+00:01:15,053 --> 00:01:22,259
+times come from the API. I'll select a
+slot, enter the reason for the visit,
+
+12
+00:01:22,279 --> 00:01:23,809
+and confirm.
+
+13
+00:01:27,887 --> 00:01:34,499
+The confirmation gives me an appointment
+ID. I'll open that visit, then sign
+
+14
+00:01:34,519 --> 00:01:38,092
+out and switch to the doctor workspace.
+
+15
+00:01:42,166 --> 00:01:48,095
+Dr. Rao can review his own patients and
+open the appointment I just booked.
+
+16
+00:01:48,115 --> 00:01:52,495
+I'll mark it complete and open the
+prescription editor.
+
+17
+00:01:56,567 --> 00:02:01,664
+I'll select Paracetamol from the medicine
+catalog and fill in the sample
+
+18
+00:02:01,684 --> 00:02:07,349
+instructions. The prescription saves
+against this completed appointment and
+
+19
+00:02:07,369 --> 00:02:09,681
+becomes visible to Priya.
+
+20
+00:02:13,755 --> 00:02:20,114
+Before checking out, I'll sign in as the
+pharmacist and look up Paracetamol.
+
+21
+00:02:20,134 --> 00:02:25,285
+This gives us the starting inventory count
+for the comparison.
+
+22
+00:02:29,363 --> 00:02:34,359
+Back in Priya's account, the new
+prescription appears under My
+
+23
+00:02:34,379 --> 00:02:39,750
+prescriptions. I can open it and add its
+items to the pharmacy cart
+
+24
+00:02:39,770 --> 00:02:40,998
+directly.
+
+25
+00:02:45,071 --> 00:02:50,810
+The cart shows two units. When I place the
+order, the backend checks
+
+26
+00:02:50,830 --> 00:02:56,348
+availability and updates inventory in the
+same transaction that creates the
+
+27
+00:02:56,368 --> 00:02:57,360
+order.
+
+28
+00:03:01,444 --> 00:03:07,578
+Now the pharmacy inventory is two units
+lower. I'll open the pending order
+
+29
+00:03:07,598 --> 00:03:14,088
+and mark it delivered. The updated status
+is visible in the order list.
+
+30
+00:03:18,163 --> 00:03:24,445
+Next I'll open the administrator dashboard.
+The completed visit appears in
+
+31
+00:03:24,465 --> 00:03:30,747
+the latest appointments. The charts and
+revenue totals reflect the records
+
+32
+00:03:30,767 --> 00:03:32,463
+in PostgreSQL.
+
+33
+00:03:36,536 --> 00:03:42,014
+To show an edge case, I'll switch back to
+the patient account and add
+
+34
+00:03:42,034 --> 00:03:47,883
+Paracetamol again. This time I'll request
+more than the number of units in
+
+35
+00:03:47,903 --> 00:03:48,901
+stock.
+
+36
+00:03:52,975 --> 00:03:59,048
+The backend rejects the order and tells me
+how many units are left. A failed
+
+37
+00:03:59,068 --> 00:04:04,589
+checkout leaves both the order list and the
+stock count unchanged.
+
+38
+00:04:08,666 --> 00:04:14,862
+That's the MediCare workflow. The live app
+and source repository are linked
+
+39
+00:04:14,882 --> 00:04:20,036
+in my submission. Thank you for reviewing
+the project.
